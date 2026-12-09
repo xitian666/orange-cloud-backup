@@ -1,0 +1,4 @@
+*.apk binary
+*.jks binary
+*.zst binary
+*.bundle binary
